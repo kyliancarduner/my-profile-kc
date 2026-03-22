@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>SportMate – Joue partout dans le monde</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+/* ════════════════════════════════════════
+   SPORTMATE — PREMIUM v3  (styles inline supprimés — voir style.css)
+   ════════════════════════════════════════ */</style>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- GRAIN -->
+<div class="grain"></div>
+
+<!-- ══ NAVBAR ══ -->
+<header class="nav" id="nav">
+  <a href="#" class="nav__logo">
+    <svg width="26" height="26" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#FF4D1C" stroke-width="2"/><path d="M8 14h12M14 8v12" stroke="#FF4D1C" stroke-width="2.5" stroke-linecap="round"/></svg>
+    SportMate
+  </a>
+  <nav class="nav__links">
+    <a href="#sports">Sports</a>
+    <a href="#communaute">Communauté</a>
+    <a href="#features">Fonctionnalités</a>
+    <a href="#comment">Comment</a>
+    <a href="#avis">Avis</a>
+  </nav>
+  <div class="nav__right">
+    <a href="#" class="nav__login">Connexion</a>
+    <a href="#" class="btn btn-nav">Commencer gratuitement</a>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero__orb hero__orb1"></div>
+  <div class="hero__orb hero__orb2"></div>
+  <div class="hero__orb hero__orb3"></div>
+  <div class="hero__grid"></div>
+
+  <div class="hero__left">
+    <div class="hero__pill"><span class="hero__pill-dot"></span> 128 joueurs en ligne maintenant</div>
+    <h1 class="hero__title">Trouve un match<br><em>n'importe où</em><br>dans le monde.</h1>
+    <p class="hero__sub">Tu es expatrié ou en voyage ? SportMate te connecte en quelques secondes à des joueurs locaux pour du basket, tennis ou foot.</p>
+    <div class="hero__btns">
+      <a href="#sports" class="btn btn-or btn-lg">Trouver un match <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#comment" class="btn btn-out btn-lg">Comment ça marche</a>
+    </div>
+    <div class="hero__proof">
+      <div class="av-stack">
+        <div class="av" style="background:#e06c38">JD</div>
+        <div class="av" style="background:#3b82f6">AM</div>
+        <div class="av" style="background:#22c55e">SK</div>
+        <div class="av" style="background:#a855f7">LN</div>
+      </div>
+      <p>+2 400 matchs trouvés ce mois-ci</p>
+    </div>
+  </div>
+
+  <div class="hero__right">
+    <div class="hero__ring1"></div>
+    <div class="hero__ring2"></div>
+    <div class="hero__ring-dot"></div>
+    <div class="fcard fcard--a">
+      <span class="fcard__ico">🏀</span>
+      <div class="fcard__body"><strong>Match 3v3</strong><p>Oberkampf · Ce soir 19h</p></div>
+      <span class="fcard__badge">3 places</span>
+    </div>
+    <div class="fcard fcard--b">
+      <span class="fcard__ico">⚽</span>
+      <div class="fcard__body"><strong>Ahmed M.</strong><p>Rejoint il y a 2 min</p></div>
+      <span class="fcard__ping"></span>
+    </div>
+    <div class="fcard fcard--c">
+      <span class="fcard__ico">🎾</span>
+      <div class="fcard__body"><strong>Sofia K.</strong><p>Cherche partenaire double</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MARQUEE ══ -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marquee">
+    <span class="marquee-item"><span>🏀</span> Basket</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🎾</span> Tennis</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>⚽</span> Football</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🌍</span> 40+ pays</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>⚡</span> Connexion instantanée</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🏅</span> Tous niveaux</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>📍</span> Paris · Tokyo · NYC · Berlin · Dubai</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🆓</span> Gratuit</span>
+    <span class="marquee-sep">·</span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item"><span>🏀</span> Basket</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🎾</span> Tennis</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>⚽</span> Football</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🌍</span> 40+ pays</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>⚡</span> Connexion instantanée</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🏅</span> Tous niveaux</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>📍</span> Paris · Tokyo · NYC · Berlin · Dubai</span>
+    <span class="marquee-sep">·</span>
+    <span class="marquee-item"><span>🆓</span> Gratuit</span>
+    <span class="marquee-sep">·</span>
+  </div>
+</div>
+
+<!-- ══ STATS ══ -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat-cell"><div class="stat-val">2<span>400+</span></div><div class="stat-label">Matchs trouvés ce mois</div></div>
+      <div class="stat-cell"><div class="stat-val">40<span>+</span></div><div class="stat-label">Pays couverts</div></div>
+      <div class="stat-cell"><div class="stat-val">98<span>%</span></div><div class="stat-label">Satisfaction joueurs</div></div>
+      <div class="stat-cell"><div class="stat-val">&lt;2<span>min</span></div><div class="stat-label">Pour trouver un match</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SPORTS — FLEXBOX CARDS ══ -->
+<section class="sec" id="sports">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Nos sports</span>
+      <h2 class="sec-title">Choisis <span class="u-or">ton terrain</span></h2>
+      <p class="sec-desc">Trois sports, une même promesse : jouer où que tu sois, avec qui tu veux.</p>
+    </div>
+    <div class="sport-flex">
+      <article class="sport-card reveal" style="--c:#FF4D1C;--cr:255,77,28">
+        <div class="sport-card__shine"></div><div class="sport-card__blob"></div>
+        <div class="sport-card__top">
+          <div class="sport-card__ico">🏀</div>
+          <span class="sport-card__nb">128 joueurs</span>
+        </div>
+        <h3>Basket</h3>
+        <p>Pickup game, 3×3 ou entraînement libre. Les terrains ouverts t'attendent à chaque coin de rue.</p>
+        <div class="tag-row"><span class="tag">Pickup</span><span class="tag">3×3</span><span class="tag">5×5</span></div>
+        <a class="sport-cta" href="#">Trouver un match →</a>
+      </article>
+      <article class="sport-card reveal" style="--c:#22c55e;--cr:34,197,94;--d:100ms">
+        <div class="sport-card__shine"></div><div class="sport-card__blob"></div>
+        <div class="sport-card__ribbon">Populaire</div>
+        <div class="sport-card__top">
+          <div class="sport-card__ico">🎾</div>
+          <span class="sport-card__nb">84 joueurs</span>
+        </div>
+        <h3>Tennis</h3>
+        <p>Simple ou double, trouve quelqu'un à ton niveau. Réserve un court et joue dès aujourd'hui.</p>
+        <div class="tag-row"><span class="tag">Simple</span><span class="tag">Double</span><span class="tag">Coaching</span></div>
+        <a class="sport-cta" href="#" style="color:#22c55e">Trouver un match →</a>
+      </article>
+      <article class="sport-card reveal" style="--c:#3b82f6;--cr:59,130,246;--d:200ms">
+        <div class="sport-card__shine"></div><div class="sport-card__blob"></div>
+        <div class="sport-card__top">
+          <div class="sport-card__ico">⚽</div>
+          <span class="sport-card__nb">212 joueurs</span>
+        </div>
+        <h3>Football</h3>
+        <p>5v5, 7v7 ou freestyle. Rejoins une équipe ou crée la tienne en quelques minutes.</p>
+        <div class="tag-row"><span class="tag">5v5</span><span class="tag">7v7</span><span class="tag">Freestyle</span></div>
+        <a class="sport-cta" href="#" style="color:#3b82f6">Trouver un match →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ UI KIT ══ -->
+<section class="sec sec-alt" id="uikit">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Design System</span>
+      <h2 class="sec-title">UI <span class="u-or">Kit</span></h2>
+      <p class="sec-desc">Les composants réutilisables qui constituent l'interface SportMate.</p>
+    </div>
+    <div class="uikit-grid">
+      <div class="ukit-card reveal">
+        <p class="ukit-lbl">Palette de couleurs</p>
+        <div class="swatches">
+          <div class="sw" style="background:#FF4D1C" title="Primary #FF4D1C"></div>
+          <div class="sw" style="background:#08080f" title="Dark #08080f"></div>
+          <div class="sw" style="background:#22c55e" title="Green #22c55e"></div>
+          <div class="sw" style="background:#3b82f6" title="Blue #3b82f6"></div>
+          <div class="sw sw-bd" style="background:#141420" title="Surface #141420"></div>
+          <div class="sw sw-bd" style="background:#1a1a28" title="Muted #1a1a28"></div>
+        </div>
+      </div>
+      <div class="ukit-card reveal" style="--d:80ms">
+        <p class="ukit-lbl">Typographie</p>
+        <p class="t-disp">SYNE 800</p>
+        <p class="t-h2">Titre de section</p>
+        <p class="t-body">Manrope — texte courant élégant et lisible pour toutes les descriptions.</p>
+        <p class="t-cap">Caption · Label · Metadata</p>
+      </div>
+      <div class="ukit-card reveal" style="--d:160ms">
+        <p class="ukit-lbl">Boutons</p>
+        <div class="btn-row2">
+          <button class="btn btn-or">Primary</button>
+          <button class="btn btn-out">Outline</button>
+          <button class="btn btn-ghost">Ghost</button>
+          <button class="btn btn-or btn-sm">Small</button>
+          <button class="btn btn-or" disabled>Disabled</button>
+        </div>
+      </div>
+      <div class="ukit-card reveal" style="--d:240ms">
+        <p class="ukit-lbl">Badges & tags</p>
+        <div class="badge-row2">
+          <span class="badge b-or">🏀 Basket</span>
+          <span class="badge b-gr">🎾 Tennis</span>
+          <span class="badge b-bl">⚽ Foot</span>
+          <span class="badge b-gr-s">Disponible</span>
+          <span class="badge b-rd-s">Complet</span>
+          <span class="badge b-or-s">Nouveau</span>
+        </div>
+      </div>
+      <div class="ukit-card reveal" style="--d:320ms">
+        <p class="ukit-lbl">Formulaire</p>
+        <div class="form-col">
+          <div class="field"><label>Ville</label><input type="text" placeholder="Paris, Tokyo, NYC…"/></div>
+          <div class="field"><label>Sport</label><select><option>Basket</option><option>Tennis</option><option>Football</option></select></div>
+        </div>
+      </div>
+      <div class="ukit-card reveal" style="--d:400ms">
+        <p class="ukit-lbl">Avatars</p>
+        <div class="av-row2">
+          <div class="av av-lg" style="background:#FF4D1C">JD</div>
+          <div class="av av-md" style="background:#22c55e">AM</div>
+          <div class="av av-md" style="background:#3b82f6">SK</div>
+          <div class="av av-md" style="background:#a855f7">LN</div>
+          <div class="av av-sm" style="background:#1a1a28;color:#555">+5</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES BENTO ══ -->
+<section class="sec" id="features">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Fonctionnalités</span>
+      <h2 class="sec-title">Tout ce dont tu <span class="u-or">as besoin</span></h2>
+      <p class="sec-desc">Une plateforme pensée pour les gens en mouvement.</p>
+    </div>
+    <div class="bento">
+      <div class="bento-card reveal">
+        <div class="bento-ico">📍</div>
+        <h4>Géolocalisation instantanée</h4>
+        <p>Trouve des joueurs dans un rayon de 5 km. En temps réel, partout dans le monde.</p>
+        <div class="bento-map">
+          <div class="map-pin" style="top:40%;left:45%"></div>
+          <div class="map-pin" style="top:25%;left:65%;width:9px;height:9px;box-shadow:0 0 0 3px rgba(255,77,28,.2)"></div>
+          <div class="map-pin" style="top:60%;left:30%;width:8px;height:8px;background:#3b82f6;box-shadow:0 0 0 3px rgba(59,130,246,.2)"></div>
+        </div>
+      </div>
+      <div class="bento-card reveal" style="--d:80ms">
+        <div class="bento-ico">⚡</div>
+        <h4>Match en moins de 2 minutes</h4>
+        <p>Algorithme de matching intelligent basé sur ton niveau, ta position et ta dispo.</p>
+        <div class="bento-bar">
+          <div class="bento-bar-item">🏀 Basket <div class="bento-bar-fill"><div style="width:72%"></div></div> 72%</div>
+          <div class="bento-bar-item">⚽ Foot <div class="bento-bar-fill"><div style="width:89%"></div></div> 89%</div>
+          <div class="bento-bar-item">🎾 Tennis <div class="bento-bar-fill"><div style="width:58%"></div></div> 58%</div>
+        </div>
+      </div>
+      <div class="bento-card reveal" style="--d:160ms">
+        <div class="bento-ico">🔔</div>
+        <h4>Notifications live</h4>
+        <p>Sois alerté dès qu'un joueur à ton niveau est disponible près de toi.</p>
+        <div class="bento-notif">
+          <div class="notif-item"><span>🏀</span> Ahmed M. cherche un 3v3 — <strong style="color:var(--or);margin-left:4px">Maintenant</strong></div>
+          <div class="notif-item"><span>🎾</span> Sofia K. disponible ce soir</div>
+        </div>
+      </div>
+      <div class="bento-card bento-card--wide reveal" style="--d:240ms">
+        <div class="bento-ico">🌍</div>
+        <h4>Disponible dans 40+ pays</h4>
+        <p>Paris, Tokyo, New York, Berlin, Dubaï, São Paulo… SportMate fonctionne partout où tu poses tes valises. La communauté grandit chaque semaine.</p>
+        <div class="tag-row" style="margin-top:.5rem">
+          <span class="tag">🇫🇷 Paris</span><span class="tag">🇯🇵 Tokyo</span><span class="tag">🇺🇸 New York</span><span class="tag">🇩🇪 Berlin</span><span class="tag">🇦🇪 Dubaï</span><span class="tag">🇧🇷 São Paulo</span><span class="tag">+ 35 villes</span>
+        </div>
+      </div>
+      <div class="bento-card reveal" style="--d:320ms">
+        <div class="bento-ico">🏅</div>
+        <h4>Tous les niveaux</h4>
+        <p>Débutant, intermédiaire ou expert — tu trouves toujours quelqu'un à ta hauteur.</p>
+      </div>
+      <div class="bento-card reveal" style="--d:400ms">
+        <div class="bento-ico">🆓</div>
+        <h4>100% gratuit</h4>
+        <p>Aucun abonnement, aucune commission. SportMate reste gratuit pour toujours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PLAYER GRID ══ -->
+<section class="sec sec-alt" id="communaute">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Communauté</span>
+      <h2 class="sec-title">Joueurs <span class="u-or">disponibles</span></h2>
+      <p class="sec-desc">Des partenaires près de toi, prêts à jouer maintenant.</p>
+    </div>
+    <div class="filter-row">
+      <button class="fbtn on">Tous</button>
+      <button class="fbtn">🏀 Basket</button>
+      <button class="fbtn">🎾 Tennis</button>
+      <button class="fbtn">⚽ Foot</button>
+    </div>
+    <div class="player-grid">
+      <article class="pcard pcard-hl reveal">
+        <div class="pcard__hd">
+          <div class="pcard__avwrap"><div class="av av-md" style="background:#e06c38">AM</div><div class="pcard__dot dot-on"></div></div>
+          <div><h4>Ahmed M.</h4><p class="pcard__loc">📍 Paris 11e · Expat marocain</p></div>
+        </div>
+        <div class="pcard__tags"><span class="badge b-or">🏀 Basket</span><span class="badge b-or-s">Intermédiaire</span></div>
+        <p class="pcard__bio">"Dispo ce soir pour un 3v3. Court Oberkampf ou Belleville."</p>
+        <div class="pcard__ft"><span class="pcard__time">Il y a 3 min</span><button class="btn btn-sm btn-out">Contacter</button></div>
+      </article>
+      <article class="pcard reveal" style="--d:80ms">
+        <div class="pcard__hd">
+          <div class="pcard__avwrap"><div class="av av-md" style="background:#3b82f6">SK</div><div class="pcard__dot dot-on"></div></div>
+          <div><h4>Sofia K.</h4><p class="pcard__loc">📍 Paris 6e · Expat grecque</p></div>
+        </div>
+        <div class="pcard__tags"><span class="badge b-gr">🎾 Tennis</span><span class="badge b-gr-s">Avancée</span></div>
+        <p class="pcard__bio">"Je cherche un partenaire pour double mixte ce week-end, Luxembourg."</p>
+        <div class="pcard__ft"><span class="pcard__time">Il y a 8 min</span><button class="btn btn-sm btn-out">Contacter</button></div>
+      </article>
+      <article class="pcard reveal" style="--d:160ms">
+        <div class="pcard__hd">
+          <div class="pcard__avwrap"><div class="av av-md" style="background:#4b5563">JR</div><div class="pcard__dot dot-away"></div></div>
+          <div><h4>James R.</h4><p class="pcard__loc">📍 Paris 18e · Expat brit</p></div>
+        </div>
+        <div class="pcard__tags"><span class="badge b-bl">⚽ Foot</span><span class="badge b-or-s">Débutant</span></div>
+        <p class="pcard__bio">"Cherche équipe 5v5 amical. Montmartre ou Barbès, quand vous voulez."</p>
+        <div class="pcard__ft"><span class="pcard__time">Il y a 22 min</span><button class="btn btn-sm btn-out">Contacter</button></div>
+      </article>
+      <article class="pcard reveal" style="--d:240ms">
+        <div class="pcard__hd">
+          <div class="pcard__avwrap"><div class="av av-md" style="background:#a855f7">LN</div><div class="pcard__dot dot-on"></div></div>
+          <div><h4>Léa N.</h4><p class="pcard__loc">📍 Paris 3e · Expat canadienne</p></div>
+        </div>
+        <div class="pcard__tags"><span class="badge b-or">🏀 Basket</span><span class="badge b-bl">⚽ Foot</span></div>
+        <p class="pcard__bio">"Multi-sport, dispo en journée. Cherche ambiance sympa avant tout !"</p>
+        <div class="pcard__ft"><span class="pcard__time">Il y a 1 h</span><button class="btn btn-sm btn-out">Contacter</button></div>
+      </article>
+      <article class="pcard reveal" style="--d:320ms">
+        <div class="pcard__hd">
+          <div class="pcard__avwrap"><div class="av av-md" style="background:#dc2626">MC</div><div class="pcard__dot dot-on"></div></div>
+          <div><h4>Marco C.</h4><p class="pcard__loc">📍 Paris 15e · Expat italien</p></div>
+        </div>
+        <div class="pcard__tags"><span class="badge b-bl">⚽ Foot</span><span class="badge b-gr-s">Expert</span></div>
+        <p class="pcard__bio">"Semi-pro, cherche niveau pour s'entretenir. 7v7 ou technique."</p>
+        <div class="pcard__ft"><span class="pcard__time">Il y a 2 h</span><button class="btn btn-sm btn-out">Contacter</button></div>
+      </article>
+      <article class="pcard reveal" style="--d:400ms">
+        <div class="pcard__hd">
+          <div class="pcard__avwrap"><div class="av av-md" style="background:#0891b2">YT</div><div class="pcard__dot dot-away"></div></div>
+          <div><h4>Yuki T.</h4><p class="pcard__loc">📍 Paris 2e · Expat japonaise</p></div>
+        </div>
+        <div class="pcard__tags"><span class="badge b-gr">🎾 Tennis</span><span class="badge b-or-s">Intermédiaire</span></div>
+        <p class="pcard__bio">"Dispo le matin avant 10h en semaine. Niveau régulier de club."</p>
+        <div class="pcard__ft"><span class="pcard__time">Il y a 3 h</span><button class="btn btn-sm btn-out">Contacter</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS ══ -->
+<section class="sec" id="comment">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Le concept</span>
+      <h2 class="sec-title">Prêt en <span class="u-or">3 étapes</span></h2>
+      <p class="sec-desc">Simple, rapide, et efficace. Comme un bon match.</p>
+    </div>
+    <div class="steps-row">
+      <div class="step-card reveal"><div class="step-num">01</div><h4>Crée ton profil</h4><p>Indique tes sports, ton niveau et tes dispos. 2 minutes chrono.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step-card reveal" style="--d:120ms"><div class="step-num">02</div><h4>Cherche un match</h4><p>Filtre par sport, ville, niveau. Vois les joueurs disponibles en temps réel.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step-card reveal" style="--d:240ms"><div class="step-num">03</div><h4>Joue !</h4><p>Contacte ton partenaire, confirmez le lieu et l'heure — et jouez.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="sec sec-alt" id="avis">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-eyebrow">Témoignages</span>
+      <h2 class="sec-title">Ils ont <span class="u-or">joué grâce à nous</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="tcard reveal">
+        <div class="tcard__stars">⭐⭐⭐⭐⭐</div>
+        <p class="tcard__quote">"J'étais à Tokyo pour 3 semaines, je pensais ne pas pouvoir jouer au basket. En 10 minutes sur SportMate j'avais un match le soir même. Incroyable."</p>
+        <div class="tcard__author">
+          <div class="av av-md" style="background:#e06c38">TL</div>
+          <div><h5>Thomas L.</h5><p>Expatrié français au Japon</p></div>
+        </div>
+      </div>
+      <div class="tcard reveal" style="--d:100ms">
+        <div class="tcard__stars">⭐⭐⭐⭐⭐</div>
+        <p class="tcard__quote">"En tant qu'expat, c'est difficile de recréer un réseau sportif. SportMate a résolu ce problème en quelques jours. J'ai trouvé mes partenaires de tennis réguliers ici."</p>
+        <div class="tcard__author">
+          <div class="av av-md" style="background:#3b82f6">MR</div>
+          <div><h5>Maria R.</h5><p>Expatriée espagnole à Paris</p></div>
+        </div>
+      </div>
+      <div class="tcard reveal" style="--d:200ms">
+        <div class="tcard__stars">⭐⭐⭐⭐⭐</div>
+        <p class="tcard__quote">"Je voyageais pour le travail chaque semaine. SportMate m'a permis de maintenir ma pratique du foot dans toutes les villes. C'est devenu indispensable."</p>
+        <div class="tcard__author">
+          <div class="av av-md" style="background:#22c55e">KB</div>
+          <div><h5>Kevin B.</h5><p>Consultant — 15 villes en 2024</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA BAND ══ -->
+<section class="cta-sec">
+  <div class="cta-orb"></div>
+  <div class="container">
+    <h2>Le terrain<br>t'attend.</h2>
+    <p>Rejoins 2 400+ joueurs qui ont déjà trouvé leur partenaire ce mois-ci.</p>
+    <a href="#" class="btn btn-or btn-lg" style="font-size:1.05rem;padding:1rem 2.2rem">Créer mon profil — c'est gratuit <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">
+          <svg width="22" height="22" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#FF4D1C" stroke-width="2"/><path d="M8 14h12M14 8v12" stroke="#FF4D1C" stroke-width="2.5" stroke-linecap="round"/></svg>
+          SportMate
+        </a>
+        <p>La plateforme qui connecte les sportifs expatriés et voyageurs pour des matchs locaux. Basket, tennis, football — partout dans le monde.</p>
+      </div>
+      <div class="footer__col">
+        <h6>Sports</h6>
+        <a href="#">Basket</a>
+        <a href="#">Tennis</a>
+        <a href="#">Football</a>
+      </div>
+      <div class="footer__col">
+        <h6>Produit</h6>
+        <a href="#">Comment ça marche</a>
+        <a href="#">Fonctionnalités</a>
+        <a href="#">Tarifs</a>
+        <a href="#">Blog</a>
+      </div>
+      <div class="footer__col">
+        <h6>Entreprise</h6>
+        <a href="#">À propos</a>
+        <a href="#">Carrières</a>
+        <a href="#">Contact</a>
+        <a href="#">CGU</a>
+      </div>
+    </div>
+    <div class="footer__bot">
+      <p class="footer__copy">© 2025 SportMate — Projet scolaire</p>
+      <div class="footer__socials">
+        <a href="#" class="soc-btn" title="Twitter">𝕏</a>
+        <a href="#" class="soc-btn" title="Instagram">IG</a>
+        <a href="#" class="soc-btn" title="TikTok">TK</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
